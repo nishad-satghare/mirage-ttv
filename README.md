@@ -1,11 +1,8 @@
 # MIRAGE-TTV
 
-**MIRAGE** — ML Inference of Rates of Artifact-Generated Events. (Unrelated to the STScI
-"Mirage" JWST data simulator.)
+**MIRAGE** — ML Inference of Rates of Artifact-Generated Events.
 
-CSRSEF / WSSEF 2027 science-fair project by Nishad Satghare. This project is separate from
-the student's AP Research project (`tess-ephemeris-ap-research`); it reuses that project's
-injection code and TESS noise templates as tools, credited in `data/README.md`.
+CSRSEF / WSSEF 2027 science-fair project by Nishad Satghare. 
 
 ## Goal (working summary)
 
