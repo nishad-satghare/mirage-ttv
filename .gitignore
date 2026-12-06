@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Large or regenerable outputs
+results/
+data/raw/
+*.fits
+
+# OS
+.DS_Store

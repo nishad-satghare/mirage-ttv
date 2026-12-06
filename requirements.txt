@@ -1,0 +1,13 @@
+# Versions are pinned in requirements-lock.txt after the first install (pip freeze).
+numpy
+scipy
+pandas
+matplotlib
+astropy
+astroquery
+lightkurve
+batman-package
+setuptools
+scikit-learn
+pytest
+pyyaml
